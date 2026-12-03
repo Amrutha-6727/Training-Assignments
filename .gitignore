@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build folders
+**/bin/
+**/obj/
+
+# Test results
+**/TestResults/
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment secrets
+.env
+.env.*
+!.env.example

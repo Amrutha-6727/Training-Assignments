@@ -1,0 +1,140 @@
+@media (max-width: 991.98px) {
+  .chapter-compass { display: none; }
+  .studio-board { grid-template-columns: 1fr; }
+  .studio-choices { flex-direction: row; flex-wrap: wrap; }
+  .studio-chip { flex: 1 1 140px; }
+  .studio-line { max-width: 22ch; }
+  .entry-copy { left: 5vw; width: 38vw; }
+  .site-navbar { min-height: 72px; }
+  .section-heading { margin-bottom: 2.7rem; }
+  .business-card, .business-card--feature { min-height: 470px; }
+  .legacy-grid { grid-template-columns: minmax(210px, .7fr) minmax(0, 1.3fr); gap: 2rem; }
+  .legacy-info { right: -.5rem; }
+  .leadership-panel__art { right: 4%; width: 36vw; opacity: .72; }
+  .leadership-panel__art > span { font-size: 9rem; }
+  .leadership-panel__art i:nth-of-type(1) { transform: translate(-8rem, -5rem); }
+  .leadership-panel__art i:nth-of-type(2) { transform: translate(6rem, -8rem); }
+  .leadership-panel__art i:nth-of-type(3) { transform: translate(8rem, 5rem); }
+  .journey-header__note { max-width: 220px; }
+  .values-card { min-height: 270px; padding: 1.2rem; }
+}
+
+@media (max-width: 767.98px) {
+  html { scroll-padding-top: 4.5rem; }
+  .entry-vignette { background: linear-gradient(0deg, rgba(2,7,18,.74), rgba(2,7,18,.1) 35%, rgba(2,7,18,.32)), linear-gradient(90deg, rgba(2,7,18,.1), transparent 70%); }
+  .entry-topline { top: 1.3rem; right: 1.25rem; left: 1.25rem; font-size: 8px; }
+  .entry-topline__right { letter-spacing: .12em; }
+  .entry-copy { top: auto; bottom: 4.8rem; left: 1.5rem; width: min(78vw, 340px); transform: none; }
+  .entry-copy h1 { margin: .7rem 0 .5rem; font-size: clamp(2rem, 9vw, 3.3rem); }
+  .entry-copy .eyebrow { margin-bottom: .45rem; }
+  .entry-description { margin-bottom: 0; font-size: 12px; }
+  .entry-scroll-cue { margin-top: .9rem; font-size: 8px; }
+  .entry-hotspot { width: var(--hotspot-width, clamp(7rem, 33vw, 12rem)); height: var(--hotspot-height, 12rem); }
+  .entry-credit { right: 1.25rem; bottom: 1rem; left: 1.25rem; font-size: 8px; }
+  .site-navbar { min-height: 66px; padding: 0 1.25rem; }
+  .header-actions { gap: .9rem; }
+  .header-contact { display: none; }
+  .full-menu__inner { justify-content: flex-start; padding: 7rem 1.5rem 1.5rem; }
+  .full-menu__links { grid-template-columns: 1fr; gap: 0; }
+  .full-menu__links a { padding: .32rem 0; font-size: clamp(1.65rem, 6vw, 2.3rem); }
+  .full-menu__footer { margin-top: 2rem; font-size: 8px; }
+  .hero-content { padding-top: 6rem; padding-bottom: 3.2rem; }
+  .portal__copy h2 { font-size: clamp(2.8rem, 12vw, 4.2rem); }
+  .portal__skip { right: 1rem; bottom: 1rem; }
+  .icon-dock__item { flex-basis: 148px; min-height: 96px; }
+  .studio-stage { min-height: 320px; border-radius: 24px; }
+  .hero-title { margin: 1.5rem 0 2.4rem; font-size: clamp(2.75rem, 12vw, 5.6rem); }
+  .hero-bottom { align-items: center; }
+  .hero-bottom p { max-width: 250px; font-size: 13px; }
+  .round-link { min-width: 118px; min-height: 48px; }
+  .hero-index { right: 1.3rem; bottom: 1.2rem; }
+  .hero-note { display: none; }
+  .section { padding: 5rem 0; }
+  .section-title { font-size: clamp(2.5rem, 10vw, 4.5rem); }
+  .section-heading { margin-bottom: 2rem; }
+  .legacy-section { min-height: 0; padding: 5.5rem 0 7rem; }
+  .legacy-year { top: 16%; left: 58%; font-size: clamp(16rem, 76vw, 31rem); }
+  .legacy-heading { margin-bottom: 2.4rem; }
+  .legacy-heading h2 { font-size: clamp(2.7rem, 11vw, 5rem); }
+  .legacy-grid { grid-template-columns: 1fr; gap: 1.4rem; }
+  .legacy-story { padding: 0; }
+  .legacy-story__lead { max-width: 430px; font-size: clamp(1.55rem, 6vw, 2rem); }
+  .legacy-story__copy { margin: .7rem 0 1rem; }
+  .legacy-visual { padding: .5rem .3rem 2rem 0; }
+  .legacy-image-frame { height: min(112vw, 500px); min-height: 340px; }
+  .legacy-info { right: -.15rem; bottom: -.2rem; width: min(220px, 62%); min-height: 150px; padding: 1.1rem; }
+  .legacy-info strong { font-size: 2.5rem; }
+  .legacy-image-label { right: 3.8rem; font-size: 7px; }
+  .legacy-hotspot { right: 18%; }
+  .journey-section { min-height: 100svh; align-items: flex-start; padding: 5.3rem 0 2.5rem; }
+  .journey-header { display: block; margin-bottom: 2rem; }
+  .journey-header h2 { font-size: clamp(2.4rem, 10.5vw, 4.5rem); }
+  .journey-header__note { max-width: 310px; margin-top: 1rem; }
+  .journey-story { min-height: 0; margin-bottom: 2rem; }
+  .journey-period { font-size: clamp(2.35rem, 9.2vw, 4rem); }
+  .journey-description { min-height: 0; }
+  .journey-track { display: flex; overflow-x: auto; padding-bottom: .35rem; scrollbar-width: thin; scrollbar-color: #6288c4 rgba(255,255,255,.1); }
+  .journey-marker { flex: 0 0 112px; }
+  .journey-marker__label { font-size: 10px; }
+  .journey-road { right: -24%; bottom: -1%; width: 100%; height: 26%; opacity: .38; }
+  .universe-map { display: grid; height: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; padding: 1.3rem 0; }
+  .universe-lines { display: none; }
+  .universe-core { position: relative; top: auto; left: auto; grid-column: 1 / -1; width: 140px; margin: 0 auto 1rem; transform: none; }
+  .universe-core__orbit { inset: -10px; }
+  .universe-node, .universe-node--one, .universe-node--two, .universe-node--three, .universe-node--four, .universe-node--five, .universe-node--six { position: relative; inset: auto; width: auto; min-height: 104px; transform: none; }
+  .universe-node:hover, .universe-node:focus-visible, .universe-node--one:hover, .universe-node--one:focus-visible, .universe-node--four:hover, .universe-node--four:focus-visible { transform: translateY(-3px); }
+  .values-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .values-card { min-height: 240px; }
+  .business-card, .business-card--feature { min-height: 430px; }
+  .stage-card { grid-template-columns: 1fr; min-height: 0; }
+  .stage-visual { min-height: 300px; order: -1; }
+  .stage-copy h3 { max-width: 16ch; }
+  .stage-rail { align-items: stretch; flex-direction: column; }
+  .stage-pause { align-self: flex-start; }
+  .business-card__content { right: 1.35rem; left: 1.35rem; }
+  .source-note { line-height: 1.6; }
+  .leadership-section { padding-bottom: 4rem; }
+  .leadership-panel { min-height: 460px; align-items: flex-start; padding: 2.5rem 1.6rem; }
+  .leadership-panel__art { top: auto; right: -5%; bottom: -31%; width: 75vw; transform: none; opacity: .52; }
+  .leadership-panel__index { right: 1.2rem; }
+  .innovation-section { padding-top: 1rem; }
+  .innovation-visual { min-height: 350px; }
+  .innovation-tag { font-size: 7px; }
+  .sustainability-section { min-height: 560px; }
+  .sustainability-content { padding-top: 4rem; padding-bottom: 4rem; }
+  .sustainability-caption { right: 1.2rem; bottom: 1.2rem; }
+  .achievement-card { min-height: 240px; padding-right: .8rem; }
+  .achievement-card + .achievement-card { padding-left: .9rem; }
+  .achievement-number { font-size: clamp(3.5rem, 15vw, 5.5rem); }
+  .careers-section { padding-bottom: 4rem; }
+  .careers-panel { min-height: 430px; align-items: flex-start; flex-direction: column; justify-content: center; gap: 2rem; padding: 2.4rem 1.6rem; }
+  .careers-orbit { right: -20%; width: 240px; opacity: .55; }
+  .careers-orbit--two { right: -31%; width: 330px; }
+  .contact-section { padding-top: 2rem; }
+  .contact-form { padding: 1.4rem; }
+  .footer-main { flex-wrap: wrap; padding-bottom: 1.8rem; }
+  .footer-main > p { order: 3; width: 100%; }
+  .footer-bottom { flex-wrap: wrap; line-height: 1.6; }
+}
+
+@media (max-width: 420px) {
+  .entry-copy { bottom: 4.2rem; }
+  .entry-copy h1 { font-size: 2rem; }
+  .entry-hotspot { width: var(--hotspot-width, 6.9rem); height: var(--hotspot-height, 11rem); }
+  .entry-brand__hint { margin-top: .55rem; }
+  .hero-title { font-size: 2.6rem; }
+  .hero-bottom { align-items: flex-start; }
+  .hero-bottom p { max-width: 185px; }
+  .round-link { min-width: 105px; padding-left: .85rem; }
+  .round-link > i { width: 29px; }
+  .universe-node { padding: .7rem; }
+  .universe-node strong { font-size: .88rem; }
+  .universe-node small { font-size: 8px; }
+  .values-card { min-height: 220px; padding: 1rem; }
+  .values-card__number { font-size: 7px; }
+  .values-card__word { font-size: clamp(1.45rem, 7vw, 2rem); }
+  .achievement-card__category { font-size: 7px; }
+  .achievement-card h3 { font-size: .88rem; }
+  .achievement-card > p:last-child { font-size: 9px; }
+  .contact-form__submit { align-items: flex-start; flex-direction: column; }
+}

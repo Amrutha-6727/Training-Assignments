@@ -1,0 +1,129 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #E65B35;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+
+/* SoleStyle Authentication Navigation */
+
+.sole-account-link {
+    color: #ffffff !important;
+    font-weight: 500;
+}
+
+    .sole-account-link:hover {
+        color: #E65B35 !important;
+    }
+
+.sole-login-btn {
+    background: #E65B35;
+    color: #ffffff !important;
+    border: 1px solid #E65B35;
+    border-radius: 7px;
+    padding: 8px 20px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+    .sole-login-btn:hover {
+        background: #c94727;
+        border-color: #c94727;
+    }
+
+.sole-register-btn {
+    background: transparent;
+    color: #E65B35 !important;
+    border: 1px solid #E65B35;
+    border-radius: 7px;
+    padding: 8px 20px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+    .sole-register-btn:hover {
+        background: #E65B35;
+        color: #ffffff !important;
+    }
+
+/* SOLESTYLE MAIN NAVBAR */
+
+.sole-navbar {
+    background: #252525;
+    padding: 14px 0;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.sole-brand {
+    color: #fff !important;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.brand-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    margin-right: 7px;
+    background: #E65B35;
+    color: white;
+    border-radius: 8px;
+}
+
+.sole-nav-link {
+    color: #fff !important;
+    font-weight: 500;
+    padding: 10px 16px !important;
+    transition: 0.3s;
+}
+
+    .sole-nav-link:hover {
+        color: #E65B35 !important;
+    }
+
+.sole-auth-links .navbar-nav {
+    gap: 10px;
+}
+
+.sole-navbar .navbar-toggler {
+    border-color: #E65B35;
+}
+
+.sole-navbar .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+@media (max-width: 991px) {
+    .sole-auth-links {
+        padding: 12px 0;
+    }
+}
+

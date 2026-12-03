@@ -1,0 +1,12 @@
+@FirstApiExample_HostAddress = http://localhost:5209
+
+GET {{FirstApiExample_HostAddress}}/api/customers/
+Accept: application/json
+
+GET {{FirstApiExample_HostAddress}}/api/customers/1001
+Accept: application/json
+   
+
+
+
+###

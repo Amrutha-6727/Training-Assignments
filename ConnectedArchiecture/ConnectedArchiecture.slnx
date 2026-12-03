@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PO.DAL/PO.DAL.csproj" />
+  <Project Path="PO.MODELS/PO.MODELS.csproj" />
+  <Project Path="PO.UI/PO.UI.csproj" />
+</Solution>

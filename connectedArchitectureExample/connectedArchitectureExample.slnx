@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../../../../../../source/repos/connectedArchitectureExample/PO.DAL/PO.DAL.csproj" />
+  <Project Path="../../../../../../source/repos/connectedArchitectureExample/PO.Model/PO.Model.csproj" />
+  <Project Path="../../../../../../source/repos/connectedArchitectureExample/PO.UI/PO.UI.csproj" />
+</Solution>

@@ -1,0 +1,14 @@
+@ApiVersioningExample_HostAddress = http://localhost:5047
+
+GET {{ApiVersioningExample_HostAddress}}/api/Customers?api-version=2.0
+Accept: application/json
+###
+
+GET {{ApiVersioningExample_HostAddress}}/api/V1.1/Customers/Hyderabad
+Accept: application/json
+X-Api-Version:1.1
+###
+GET {{ApiVersioningExample_HostAddress}}/api/Customers
+Accept: application/json
+X-Api-Version:1.0
+###

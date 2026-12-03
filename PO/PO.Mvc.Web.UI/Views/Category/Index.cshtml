@@ -1,0 +1,36 @@
+﻿@model List<Category>
+@{
+	ViewData["Title"] = "Category List!";
+}
+@if (Model != null && Model.Count > 0)
+{
+	<h1>@ViewData["PageTitle"]</h1>
+	<hr />
+	<table class="table table-hover table-striped">
+		<thead>
+			<tr>
+				<th>CategoryId</th>
+				<th>CategoryName</th>
+				<th>Address</th>
+				<th>City</th>
+				<th>Joining Date</th>
+			</tr>
+		</thead>
+		<tbody>
+			@foreach (var category in Model)
+			{
+				<tr>
+					<td>@category.CategoryId</td>
+					<td>@category.CategoryName</td>
+					<td>@category.Description</td>
+					<td>@category.IsActive</td>
+				</tr>
+			}
+		</tbody>
+	</table>
+}
+else
+{
+	<h3>>@ViewData["ErrorMessage"]</h3>
+}
+}

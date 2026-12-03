@@ -1,0 +1,15 @@
+console.log(`main module started`);
+import advanceMathModuleMessage from "./app/advance-math";
+import customer from "./app/customer";
+import basicMathModuleMessage,* as bajajMath from  "./app/basic-math";
+//import basicMathModuleMessage, { addition, division, multiplication, subtraction } from "./app/basic-math";
+console.log(basicMathModuleMessage());
+console.log(`addition -${bajajMath.addition(100,200)}`);
+console.log(`subtraction -${bajajMath.subtraction(500,200)}`);
+console.log(`Multiplication -${bajajMath.multiplication(10,450)}`);
+console.log(`divison -${bajajMath.division(1000,200)}`);
+const c1=new customer("amrutha","varshini","hyderabad");
+console.log(c1.getPersonInfo());
+const c2=new customer("namrata","kadam","pune");
+console.log(c2.getPersonInfo());
+console.log(`main module Ended`);
